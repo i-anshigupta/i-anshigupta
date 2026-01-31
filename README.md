@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="Profile.png" target="_blank">
-    <img src="Profile.png" alt="Anshika Gupta - Frontend Developer & Data Analytics" width="1000" />
+    <img src="ANSHI_BG_PIC.png" alt="Anshika Gupta - Frontend Developer & Data Analytics" width="1000" />
   </a>
 </p>
 
