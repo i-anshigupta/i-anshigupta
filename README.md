@@ -141,6 +141,7 @@ duration with dynamic filters.
 - Visualized trends using Matplotlib and Seaborn to support data-driven decision making.
 
 
+
 ---
 # 🚀 Fun Projects  
 - Simon say's
